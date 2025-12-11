@@ -1,0 +1,5 @@
+{
+  "name": "Serenity Frequencies",
+  "description": "Serenity Frequencies is a generative audio application designed to modulate cognitive states through real-time Web Audio API synthesis of Solfeggio tones and binaural beats. Integrating Google's Gemini 2.5 Flash model, it features an AI 'Spirit Guide' that analyzes user emotion to algorithmically prescribe personalized frequency therapies. Built with React, TypeScript, and Tailwind CSS, the platform offers a modern glassmorphic UI with interactive waveform visualizers for stress relief, insomnia, and focus.",
+  "requestFramePermissions": []
+}
